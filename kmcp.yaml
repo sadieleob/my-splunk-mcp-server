@@ -1,0 +1,22 @@
+name: my-splunk-mcp-server
+framework: fastmcp-python
+version: 0.1.0
+description: splunk-mcp-server
+author: Sadiel Ortega
+secrets:
+    local:
+        enabled: false
+        provider: env
+        file: .env.local
+    production:
+        enabled: false
+        provider: kubernetes
+        secretName: my-splunk-mcp-server-secrets-production
+        namespace: default
+    staging:
+        enabled: false
+        provider: kubernetes
+        secretName: my-splunk-mcp-server-secrets-staging
+        namespace: default
+created_at: 2025-09-25T11:13:38.843338823-05:00
+updated_at: 2025-09-25T11:13:38.854207694-05:00

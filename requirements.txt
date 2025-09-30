@@ -1,0 +1,4 @@
+fastmcp
+splunk-sdk
+uvicorn
+python-dotenv

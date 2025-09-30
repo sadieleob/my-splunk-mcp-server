@@ -1,0 +1,4 @@
+splunk-mcp
+fastmcp
+splunk-sdk
+uvicorn
