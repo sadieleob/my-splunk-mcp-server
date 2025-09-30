@@ -218,4 +218,4 @@ kmcp deploy mcp --apply
 
 # Check deployment status
 kubectl get mcpserver my-splunk-mcp-server
-```
+```# my-splunk-mcp-server
